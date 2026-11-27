@@ -1,4 +1,4 @@
-# Snw Ollama GUI Chat (PowerShell + WPF)
+# SnwOllamaChat a GUI Built in (PowerShell + WPF)
 
 > A dependency-free Windows desktop chat client for local **Ollama** models,
 > with streaming responses, Markdown/code rendering, file attachments,
